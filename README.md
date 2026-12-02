@@ -12,7 +12,7 @@ Computer Science student at the **University of Sydney**. I like building things
 
 ## Tools I work with
 
-- **Languages:** Python, Bash
+- **Languages:** Python, Java, C, Bash
 - **Data:** pandas, GeoPandas, Plotly, SQLite
 - **Other:** Git, Docker, Linux
 
